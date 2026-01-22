@@ -15,7 +15,7 @@ export default function Demo22Page() {
             </h1>
             {/* Updated tagline */}
             <p className="text-lg md:text-xl text-neutral-400 max-w-2xl mx-auto">
-              Fully autonomous drones for defense and industrials.
+              Fully autonomous drones for America.
             </p>
           </div>
           <div className="w-full max-w-6xl h-[600px]">
